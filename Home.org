@@ -3,7 +3,9 @@ Dette er ikke et SW prosjekt med kilde kode men et sted å samle løse tråder r
 Github er egentlig en nettsted som "hoster" git kildekode for SW prosjekter. I tillegg har det en wiki for dokumentasjon.
 Jeg ble fasinert av wiki teknologien rundt år 2000 da jeg snubla over [[https://wiki.c2.com/?WardsWiki][WardsWiki]]. Dette er forløperen til [[UseModWiki|https://www.usemod.org/cgi-bin/wiki.pl]] som seinere ble til [[MediaWiki|https://www.mediawiki.org/wiki/MediaWiki]] som brukes i Wikipedia.
 
-I forbindelse med friåret 2013/2014 ble det litt blogging på Wordpress. [[https://hildeogsvein.wordpress.com/][https://hildeogsvein.wordpress.com/]] og [[https://skandes2014.wordpress.com/][https://skandes2014.wordpress.com/]]
+I forbindelse med friåret 2013/2014 ble det litt blogging på Wordpress. [[https://hildeogsvein.wordpress.com/][https://hildeogsvein.wordpress.com/]] og [[https://skandes2014.wordpress.com/][https://skandes2014.wordpress.com/]]. Disse finnes fremdeles ( men nå med reklame da jeg ikke har betalt for å få det bort). Tenkte litt på å gjøre noe nytt i WordPress men den er litt bundet i formen og tema er ikke like lystig.
+
+Derfor blir det her, uten raklame, bilder når det passer og med min struktur. Denne siden blir en sekvensiell side med eldste først og nyeste nederst. Noen sider vil være 
 
 [[link til TullBall|TullBall]].
 
