@@ -1,7 +1,7 @@
 Welcome to the langtur wiki!
 Dette er ikke et SW prosjekt med kilde kode men et sted å samle løse tråder relatert til mitt kreft forløp som starta vinteren 2024. 
 Github er egentlig en nettsted som "hoster" git kildekode for SW prosjekter. I tillegg har det en wiki for dokumentasjon.
-Jeg ble fasinert av wiki teknologien rundt år 2000 da jeg snubla over [[https://wiki.c2.com/?WardsWiki][WardsWiki]]. Dette er forløperen til [[UseModWiki|https://www.usemod.org/cgi-bin/wiki.pl]] som seinere ble til [[MediaWiki|https://www.mediawiki.org/wiki/MediaWiki]]
+Jeg ble fasinert av wiki teknologien rundt år 2000 da jeg snubla over [[https://wiki.c2.com/?WardsWiki][WardsWiki]]. Dette er forløperen til [[UseModWiki|https://www.usemod.org/cgi-bin/wiki.pl]] som seinere ble til [[MediaWiki|https://www.mediawiki.org/wiki/MediaWiki]] som brukes i Wikipedia.
 
 [[link til TullBall|TullBall]].
 
